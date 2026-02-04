@@ -422,6 +422,73 @@ body {
 
 .about-bio {
   font-family: var(--font-serif);
+
+/* Series Page */
+.series-subtitle {
+  margin-bottom: 4rem;
+}
+
+.curator-note {
+  max-width: 900px;
+  margin: 4rem auto 6rem;
+  padding: 3rem;
+  border: 1px solid var(--color-gray-200);
+  background-color: var(--color-gray-100);
+}
+
+.curator-label {
+  margin-bottom: 1.5rem;
+}
+
+.curator-text {
+  font-family: var(--font-serif);
+  font-size: clamp(1.125rem, 1.8vw, 1.5rem);
+  font-weight: 300;
+  line-height: 1.8;
+  color: var(--color-gray-800);
+}
+
+.series-featured {
+  margin-top: 6rem;
+}
+
+.series-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+  gap: 4rem;
+  margin-top: 3rem;
+}
+
+.series-item {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.series-image-container {
+  position: relative;
+  aspect-ratio: 4/5;
+  overflow: hidden;
+  background-color: var(--color-gray-100);
+}
+
+.series-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.1);
+  transition: var(--transition-smooth);
+}
+
+.series-item:hover .series-image {
+  transform: scale(1.02);
+  filter: grayscale(100%) contrast(1.2);
+}
+
+.series-info {
+  text-align: center;
+}
+
   font-size: clamp(1.25rem, 2vw, 1.75rem);
   font-weight: 300;
   line-height: 1.8;
