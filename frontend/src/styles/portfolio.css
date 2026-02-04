@@ -446,26 +446,26 @@ body {
 
 .curator-note {
   max-width: 900px;
-  margin: 4rem auto 6rem;
-  padding: 3rem;
+  margin: 6rem auto 8rem;
+  padding: 4rem 3rem;
   border: 1px solid var(--color-gray-200);
   background-color: var(--color-gray-100);
 }
 
 .curator-label {
-  margin-bottom: 1.5rem;
+  margin-bottom: 2rem;
 }
 
 .curator-text {
   font-family: var(--font-serif);
   font-size: clamp(1.125rem, 1.8vw, 1.5rem);
   font-weight: 300;
-  line-height: 1.8;
+  line-height: 1.9;
   color: var(--color-gray-800);
 }
 
 .series-featured {
-  margin-top: 6rem;
+  margin-top: 8rem;
 }
 
 .series-grid {
