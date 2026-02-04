@@ -531,11 +531,11 @@ body {
 }
 
 .eth-domain {
-  font-family: var(--font-sans);
-  font-size: 0.875rem;
-  font-weight: 500;
-  letter-spacing: 0.05em;
-  color: var(--color-gray-600);
+  font-family: var(--font-serif);
+  font-size: 0.9375rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: var(--color-gray-700);
 }
 
 /* Responsive */
