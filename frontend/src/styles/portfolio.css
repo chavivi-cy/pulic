@@ -774,8 +774,11 @@ html {
     padding: 1rem var(--container-padding);
   }
   
+  /* Reduce brand name by 35% on mobile */
   .brand-name {
-    font-size: 1.125rem;
+    font-size: 0.975rem;
+    font-weight: 400;
+    letter-spacing: 0.06em;
   }
   
   .nav-menu {
@@ -809,5 +812,9 @@ html {
   .filter-btn {
     width: 100%;
     padding: 0.875rem 1rem;
+  }
+
+  .mobile-nav-link {
+    font-size: 1.25rem;
   }
 }
