@@ -623,4 +623,28 @@ body {
     padding: 0.5rem 0.875rem;
     font-size: 0.75rem;
   }
+  
+  .hero-section {
+    min-height: 100vh;
+  }
+  
+  .text-hero {
+    font-size: clamp(2.5rem, 12vw, 4rem);
+    line-height: 1;
+  }
+  
+  .text-subheading {
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+  }
+  
+  .collection-filter {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  
+  .filter-btn {
+    width: 100%;
+    padding: 0.875rem 1rem;
+  }
 }
