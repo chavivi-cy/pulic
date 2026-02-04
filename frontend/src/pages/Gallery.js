@@ -79,6 +79,11 @@ const Gallery = () => {
         <div className="gallery-grid">
           {displayImages.map((image) => (
             <div key={image.id} className="gallery-item">
+              {/* Collection Badge */}
+              <div className="collection-badge">
+                {image.collection === 'analog' ? 'ANALOG' : 'DIGITAL'}
+              </div>
+              
               <img 
                 src={image.url} 
                 alt={image.title} 
