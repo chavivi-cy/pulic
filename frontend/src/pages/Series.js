@@ -37,7 +37,8 @@ const Series = () => {
             Featured Works
           </h2>
           
-          <div className="series-grid">
+          {/* Desktop Grid */}
+          <div className="series-grid desktop-series">
             {works.map((work) => (
               <div key={work.id} className="series-item">
                 <div className="series-image-container">
@@ -50,6 +51,30 @@ const Series = () => {
                 </div>
                 <div className="series-info">
                   <h3 className="text-heading" style={{ fontSize: '1.75rem', marginBottom: '0.5rem' }}>
+                    {work.title}
+                  </h3>
+                  <p className="text-caption">
+                    {work.medium}, {work.year}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Mobile Horizontal Scroll */}
+          <div className="series-scroll mobile-series">
+            {works.map((work) => (
+              <div key={work.id} className="series-item-mobile">
+                <div className="series-image-container">
+                  <img 
+                    src={work.url} 
+                    alt={work.title}
+                    className="series-image"
+                    loading="lazy"
+                  />
+                </div>
+                <div className="series-info">
+                  <h3 className="text-heading" style={{ fontSize: '1.5rem', marginBottom: '0.5rem' }}>
                     {work.title}
                   </h3>
                   <p className="text-caption">
