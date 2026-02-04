@@ -66,13 +66,13 @@ const Gallery = () => {
             className={`filter-btn ${activeCollection === 'analog' ? 'active' : ''}`}
             onClick={() => setActiveCollection('analog')}
           >
-            The Analog Pulse
+            Analog Fragments
           </button>
           <button 
             className={`filter-btn ${activeCollection === 'digital' ? 'active' : ''}`}
             onClick={() => setActiveCollection('digital')}
           >
-            Digital Fragments
+            Digital Remnants
           </button>
         </div>
         
