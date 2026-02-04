@@ -6,14 +6,16 @@ export const heroData = {
   heroImage: "https://images.unsplash.com/photo-1614644176846-4f7069a61177?w=1920&q=95"
 };
 
-export const galleryImages = [
+// Collection A: The Analog Pulse (Film Photography - B&W)
+export const analogCollection = [
   {
     id: 1,
     url: "https://images.unsplash.com/photo-1429292394373-ddbcc6bb7468?w=1200&q=90",
     title: "Urban Shadows",
     camera: "Leica M6",
     film: "Kodak Tri-X 400",
-    location: "New York"
+    location: "New York",
+    collection: "analog"
   },
   {
     id: 2,
@@ -21,7 +23,8 @@ export const galleryImages = [
     title: "Crosswalk Geometry",
     camera: "Hasselblad 500CM",
     film: "Ilford HP5 Plus",
-    location: "Tokyo"
+    location: "Tokyo",
+    collection: "analog"
   },
   {
     id: 3,
@@ -29,7 +32,8 @@ export const galleryImages = [
     title: "Portrait in Noir",
     camera: "Leica M6",
     film: "Kodak Portra 400",
-    location: "Paris"
+    location: "Paris",
+    collection: "analog"
   },
   {
     id: 4,
@@ -37,7 +41,8 @@ export const galleryImages = [
     title: "The Photographer",
     camera: "Contax T2",
     film: "Cinestill 800T",
-    location: "Berlin"
+    location: "Berlin",
+    collection: "analog"
   },
   {
     id: 5,
@@ -45,7 +50,8 @@ export const galleryImages = [
     title: "Subway Solitude",
     camera: "Olympus Mju II",
     film: "Kodak Tri-X 400",
-    location: "London"
+    location: "London",
+    collection: "analog"
   },
   {
     id: 6,
@@ -53,25 +59,71 @@ export const galleryImages = [
     title: "Street Companion",
     camera: "Leica M6",
     film: "Ilford Delta 3200",
-    location: "Milan"
-  },
+    location: "Milan",
+    collection: "analog"
+  }
+];
+
+// Collection B: Digital Fragments (Digital Photography - Color + B&W)
+export const digitalCollection = [
   {
     id: 7,
-    url: "https://images.unsplash.com/photo-1629050820966-05aa95d42d82?w=1200&q=90",
-    title: "Abstract Noir",
-    camera: "Hasselblad 500CM",
-    film: "Kodak T-Max 400",
-    location: "Copenhagen"
+    url: "https://images.unsplash.com/photo-1699289644404-5bb3b9889705?w=1200&q=90",
+    title: "Golden Hour",
+    camera: "Sony α7R IV",
+    lens: "Zeiss 55mm f/1.8",
+    location: "Los Angeles",
+    collection: "digital"
   },
   {
     id: 8,
-    url: "https://images.unsplash.com/photo-1614644176846-4f7069a61177?w=1200&q=90",
-    title: "Midnight Walk",
-    camera: "Leica M6",
-    film: "Cinestill 800T",
-    location: "Seoul"
+    url: "https://images.unsplash.com/photo-1614582222696-8027eeaa31e1?w=1200&q=90",
+    title: "Rails to Infinity",
+    camera: "Canon EOS R5",
+    lens: "RF 24-70mm f/2.8",
+    location: "Chicago",
+    collection: "digital"
+  },
+  {
+    id: 9,
+    url: "https://images.unsplash.com/photo-1680698334862-81a24b4eefbf?w=1200&q=90",
+    title: "Tokyo Nights",
+    camera: "Fujifilm X-T4",
+    lens: "XF 23mm f/1.4",
+    location: "Tokyo",
+    collection: "digital"
+  },
+  {
+    id: 10,
+    url: "https://images.unsplash.com/photo-1653336251522-23cc02b96f6a?w=1200&q=90",
+    title: "Architectural Flow",
+    camera: "Sony α7R IV",
+    lens: "Sony 16-35mm f/2.8",
+    location: "Dubai",
+    collection: "digital"
+  },
+  {
+    id: 11,
+    url: "https://images.unsplash.com/photo-1643878585016-e026fa8b6166?w=1200&q=90",
+    title: "Modern Facade",
+    camera: "Nikon Z9",
+    lens: "Nikkor Z 24-120mm f/4",
+    location: "Singapore",
+    collection: "digital"
+  },
+  {
+    id: 12,
+    url: "https://images.unsplash.com/photo-1688818228795-d465bf6e3c35?w=1200&q=90",
+    title: "Red Structure",
+    camera: "Canon EOS R5",
+    lens: "RF 70-200mm f/2.8",
+    location: "Copenhagen",
+    collection: "digital"
   }
 ];
+
+// Combined gallery for all collections view
+export const galleryImages = [...analogCollection, ...digitalCollection];
 
 export const journalEntries = [
   {
