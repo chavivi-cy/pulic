@@ -805,6 +805,15 @@ html {
   .series-grid {
     grid-template-columns: 1fr;
   }
+
+  /* Enable mobile horizontal scrolls */
+  .desktop-series {
+    display: none;
+  }
+
+  .mobile-series {
+    display: flex;
+  }
   
   .curator-note {
     padding: 2rem 1.5rem;
