@@ -8,8 +8,9 @@ const Home = () => {
       <section className="hero-section">
         <img 
           src={heroData.heroImage} 
-          alt="Hero" 
+          alt="Studio CHAVIVI" 
           className="hero-image"
+          loading="eager"
         />
         <div className="hero-overlay" />
         
