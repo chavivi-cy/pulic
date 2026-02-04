@@ -1,34 +1,96 @@
-import React from 'react';
-import { galleryImages } from '../data/mock';
+import React, { useState } from 'react';
+import { analogCollection, digitalCollection, galleryImages } from '../data/mock';
 import '../styles/portfolio.css';
 
 const Gallery = () => {
+  const [activeCollection, setActiveCollection] = useState('all');
+
+  const getDisplayImages = () => {
+    switch (activeCollection) {
+      case 'analog':
+        return analogCollection;
+      case 'digital':
+        return digitalCollection;
+      default:
+        return galleryImages;
+    }
+  };
+
+  const displayImages = getDisplayImages();
+
+  const renderMetadata = (image) => {
+    if (image.collection === 'analog') {
+      return (
+        <>
+          <p className="text-metadata" style={{ color: 'rgba(255,255,255,0.8)' }}>
+            {image.camera} / {image.film}
+          </p>
+          <p className="text-caption" style={{ color: 'rgba(255,255,255,0.6)', marginTop: '0.25rem' }}>
+            {image.location}
+          </p>
+        </>
+      );
+    } else {
+      return (
+        <>
+          <p className="text-metadata" style={{ color: 'rgba(255,255,255,0.8)' }}>
+            {image.camera} / {image.lens}
+          </p>
+          <p className="text-caption" style={{ color: 'rgba(255,255,255,0.6)', marginTop: '0.25rem' }}>
+            {image.location}
+          </p>
+        </>
+      );
+    }
+  };
+
   return (
     <div className="film-grain">
       <div className="portfolio-container section-spacing" style={{ marginTop: '80px' }}>
         <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
           <h1 className="text-display">Gallery</h1>
           <p className="text-caption" style={{ marginTop: '1rem' }}>
-            A collection of fragments captured on film
+            A collection of fragments captured through different mediums
           </p>
         </div>
         
+        {/* Collection Filter */}
+        <div className="collection-filter">
+          <button 
+            className={`filter-btn ${activeCollection === 'all' ? 'active' : ''}`}
+            onClick={() => setActiveCollection('all')}
+          >
+            All Works
+          </button>
+          <button 
+            className={`filter-btn ${activeCollection === 'analog' ? 'active' : ''}`}
+            onClick={() => setActiveCollection('analog')}
+          >
+            The Analog Pulse
+          </button>
+          <button 
+            className={`filter-btn ${activeCollection === 'digital' ? 'active' : ''}`}
+            onClick={() => setActiveCollection('digital')}
+          >
+            Digital Fragments
+          </button>
+        </div>
+        
         <div className="gallery-grid">
-          {galleryImages.map((image) => (
+          {displayImages.map((image) => (
             <div key={image.id} className="gallery-item">
-              <img src={image.url} alt={image.title} />
+              <img 
+                src={image.url} 
+                alt={image.title} 
+                style={image.collection === 'digital' ? { filter: 'contrast(1.1)' } : {}}
+              />
               
               <div className="gallery-overlay">
                 <div className="gallery-metadata">
                   <h3 className="text-heading" style={{ fontSize: '1.5rem', marginBottom: '0.5rem' }}>
                     {image.title}
                   </h3>
-                  <p className="text-metadata" style={{ color: 'rgba(255,255,255,0.8)' }}>
-                    {image.camera} / {image.film}
-                  </p>
-                  <p className="text-caption" style={{ color: 'rgba(255,255,255,0.6)', marginTop: '0.25rem' }}>
-                    {image.location}
-                  </p>
+                  {renderMetadata(image)}
                 </div>
               </div>
             </div>
