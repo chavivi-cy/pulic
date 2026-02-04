@@ -9,8 +9,9 @@ import Footer from "./components/Footer";
 // Import pages
 import Home from "./pages/Home";
 import Gallery from "./pages/Gallery";
+import Series from "./pages/Series";
 import Journal from "./pages/Journal";
-import About from "./pages/About";
+import Fragments from "./pages/About";
 
 function App() {
   return (
@@ -21,8 +22,9 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/gallery" element={<Gallery />} />
+            <Route path="/series" element={<Series />} />
             <Route path="/journal" element={<Journal />} />
-            <Route path="/about" element={<About />} />
+            <Route path="/fragments" element={<Fragments />} />
           </Routes>
         </main>
         <Footer />
