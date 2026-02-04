@@ -172,7 +172,7 @@ export const seriesData = {
 
 export const fragmentsData = {
   title: "Fragments",
-  bio: "Fragments of a shadow. Between the mechanical click of a Leica and the digital pulse of the blockchain, I search for the 'indestructible'—that which Kafka sought in letters, I seek in light and grain. Navigating the quiet architecture of existence. These are my remnants."
+  bio: "Searching for the 'indestructible' between the shutter click and the blockchain. Fragments of a shadow navigating the quiet architecture of existence—where Kafka's letters meet Leica's grain, where permanence dissolves into light."
 };
 
 export const socialLinks = {
