@@ -87,6 +87,7 @@ const Gallery = () => {
               <img 
                 src={image.url} 
                 alt={image.title} 
+                loading="lazy"
                 style={image.collection === 'digital' ? { filter: 'contrast(1.1)' } : {}}
               />
               
