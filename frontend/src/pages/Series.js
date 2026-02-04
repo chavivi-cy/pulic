@@ -3,12 +3,16 @@ import { seriesData } from '../data/mock';
 import '../styles/portfolio.css';
 
 const Series = () => {
+  const title = seriesData.title;
+  const note = seriesData.curatorNote;
+  const works = seriesData.featured;
+
   return (
     <div className="film-grain">
       <div className="portfolio-container section-spacing-large" style={{ marginTop: '80px' }}>
         <div style={{ textAlign: 'center' }}>
           <h1 className="text-display" style={{ marginBottom: '2rem' }}>
-            {seriesData.title}
+            {title}
           </h1>
           <div className="series-subtitle">
             <p className="text-subheading" style={{ color: 'var(--color-gray-500)' }}>
@@ -17,7 +21,6 @@ const Series = () => {
           </div>
         </div>
         
-        {/* Curator's Note */}
         <div className="curator-note">
           <div className="curator-label">
             <p className="text-metadata" style={{ color: 'var(--color-gray-500)', marginBottom: '1.5rem' }}>
@@ -25,18 +28,17 @@ const Series = () => {
             </p>
           </div>
           <p className="curator-text">
-            {seriesData.curatorNote}
+            {note}
           </p>
         </div>
         
-        {/* Featured Works */}
         <div className="series-featured">
           <h2 className="text-heading" style={{ textAlign: 'center', marginBottom: '3rem' }}>
             Featured Works
           </h2>
           
           <div className="series-grid">
-            {seriesData.featured.map((work) => (
+            {works.map((work) => (
               <div key={work.id} className="series-item">
                 <div className="series-image-container">
                   <img 
