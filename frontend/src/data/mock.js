@@ -150,7 +150,7 @@ export const journalEntries = [
 ];
 
 export const seriesData = {
-  title: "April 2026: The First Exhibition",
+  title: "April 2026: Dissolving Boundaries",
   curatorNote: "In the liminal space between analog grain and digital precision, Studio CHAVIVI presents a meditation on permanence and impermanence. These photographs—some captured on silver halide, others on silicon sensors—converge in their pursuit of the indestructible. Each frame is both a fragment and a whole, a moment suspended between the mechanical and the infinite.",
   featured: [
     {
