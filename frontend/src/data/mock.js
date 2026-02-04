@@ -1,7 +1,7 @@
-// Mock data for SU GUANXI Photography Portfolio
+// Mock data for Studio CHAVIVI Photography Portfolio
 
 export const heroData = {
-  name: "SU GUANXI",
+  name: "Studio CHAVIVI",
   title: "Visual Artist & Web3 Builder",
   heroImage: "https://images.unsplash.com/photo-1614644176846-4f7069a61177?w=1920&q=95"
 };
