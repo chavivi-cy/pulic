@@ -22,21 +22,21 @@ const Header = () => {
     <header className={`portfolio-header ${scrolled ? 'scrolled' : ''}`}>
       <div className="header-content">
         <Link to="/" className="brand-name">
-          SU GUANXI
+          Studio CHAVIVI
         </Link>
         
         <nav className="nav-menu">
-          <Link 
-            to="/" 
-            className={`nav-link ${isActive('/') ? 'active' : ''}`}
-          >
-            Home
-          </Link>
           <Link 
             to="/gallery" 
             className={`nav-link ${isActive('/gallery') ? 'active' : ''}`}
           >
             Gallery
+          </Link>
+          <Link 
+            to="/series" 
+            className={`nav-link ${isActive('/series') ? 'active' : ''}`}
+          >
+            Series
           </Link>
           <Link 
             to="/journal" 
@@ -45,10 +45,10 @@ const Header = () => {
             Journal
           </Link>
           <Link 
-            to="/about" 
-            className={`nav-link ${isActive('/about') ? 'active' : ''}`}
+            to="/fragments" 
+            className={`nav-link ${isActive('/fragments') ? 'active' : ''}`}
           >
-            About
+            Fragments
           </Link>
           
           <button className="wallet-connect-btn">
