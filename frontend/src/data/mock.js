@@ -149,9 +149,25 @@ export const journalEntries = [
   }
 ];
 
-export const aboutData = {
-  title: "Fragments",
-  bio: "Fragments of a shadow. Between the mechanical click of a Leica and the digital pulse of the blockchain, I search for the 'indestructible'—that which Kafka sought in letters, I seek in light and grain. Navigating the quiet architecture of existence. These are my remnants."
+export const seriesData = {
+  title: "April 2026: The First Exhibition",
+  curatorNote: "In the liminal space between analog grain and digital precision, Studio CHAVIVI presents a meditation on permanence and impermanence. These photographs—some captured on silver halide, others on silicon sensors—converge in their pursuit of the indestructible. Each frame is both a fragment and a whole, a moment suspended between the mechanical and the infinite.",
+  featured: [
+    {
+      id: 1,
+      url: "https://images.unsplash.com/photo-1614644176846-4f7069a61177?w=1200&q=90",
+      title: "Midnight Walk",
+      medium: "Film Photography",
+      year: "2024"
+    },
+    {
+      id: 2,
+      url: "https://images.unsplash.com/photo-1680698334862-81a24b4eefbf?w=1200&q=90",
+      title: "Tokyo Nights",
+      medium: "Digital Photography",
+      year: "2025"
+    }
+  ]
 };
 
 export const socialLinks = {
