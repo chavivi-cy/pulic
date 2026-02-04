@@ -179,5 +179,5 @@ export const socialLinks = {
   farcaster: "https://warpcast.com/chavivi",
   twitter: "https://twitter.com/chavivi_su",
   paragraph: "https://paragraph.xyz/@the_observer",
-  ethDomain: "suguanxi.eth"
+  ethDomain: "CHAVIVI.ETH"
 };
