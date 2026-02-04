@@ -76,7 +76,8 @@ const Gallery = () => {
           </button>
         </div>
         
-        <div className="gallery-grid">
+        {/* Desktop Grid */}
+        <div className="gallery-grid desktop-gallery">
           {displayImages.map((image) => (
             <div key={image.id} className="gallery-item">
               {/* Collection Badge */}
@@ -94,6 +95,34 @@ const Gallery = () => {
               <div className="gallery-overlay">
                 <div className="gallery-metadata">
                   <h3 className="text-heading" style={{ fontSize: '1.5rem', marginBottom: '0.5rem' }}>
+                    {image.title}
+                  </h3>
+                  {renderMetadata(image)}
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        {/* Mobile Horizontal Scroll */}
+        <div className="gallery-scroll mobile-gallery">
+          {displayImages.map((image) => (
+            <div key={image.id} className="gallery-item-mobile">
+              {/* Collection Badge */}
+              <div className="collection-badge">
+                {image.collection === 'analog' ? 'ANALOG' : 'DIGITAL'}
+              </div>
+              
+              <img 
+                src={image.url} 
+                alt={image.title} 
+                loading="lazy"
+                style={image.collection === 'digital' ? { filter: 'contrast(1.1)' } : {}}
+              />
+              
+              <div className="gallery-overlay">
+                <div className="gallery-metadata">
+                  <h3 className="text-heading" style={{ fontSize: '1.25rem', marginBottom: '0.5rem' }}>
                     {image.title}
                   </h3>
                   {renderMetadata(image)}
