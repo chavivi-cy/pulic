@@ -77,12 +77,6 @@ export const digitalCollection = [
   },
   {
     id: 8,
-
-export const fragmentsData = {
-  title: "Fragments",
-  bio: "Fragments of a shadow. Between the mechanical click of a Leica and the digital pulse of the blockchain, I search for the 'indestructible'—that which Kafka sought in letters, I seek in light and grain. Navigating the quiet architecture of existence. These are my remnants."
-};
-
     url: "https://images.unsplash.com/photo-1614582222696-8027eeaa31e1?w=1200&q=90",
     title: "Rails to Infinity",
     camera: "Canon EOS R5",
@@ -174,6 +168,11 @@ export const seriesData = {
       year: "2025"
     }
   ]
+};
+
+export const fragmentsData = {
+  title: "Fragments",
+  bio: "Fragments of a shadow. Between the mechanical click of a Leica and the digital pulse of the blockchain, I search for the 'indestructible'—that which Kafka sought in letters, I seek in light and grain. Navigating the quiet architecture of existence. These are my remnants."
 };
 
 export const socialLinks = {
