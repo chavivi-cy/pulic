@@ -10,8 +10,8 @@ const Series = () => {
   return (
     <div className="film-grain">
       <div className="portfolio-container section-spacing-large" style={{ marginTop: '80px' }}>
-        <div style={{ textAlign: 'center' }}>
-          <h1 className="text-display" style={{ marginBottom: '2rem' }}>
+        <div style={{ textAlign: 'center', marginBottom: '6rem' }}>
+          <h1 className="text-display" style={{ marginBottom: '1.5rem' }}>
             {title}
           </h1>
           <div className="series-subtitle">
@@ -23,7 +23,7 @@ const Series = () => {
         
         <div className="curator-note">
           <div className="curator-label">
-            <p className="text-metadata" style={{ color: 'var(--color-gray-500)', marginBottom: '1.5rem' }}>
+            <p className="text-metadata" style={{ color: 'var(--color-gray-500)', marginBottom: '2rem' }}>
               CURATOR'S NOTE
             </p>
           </div>
@@ -33,7 +33,7 @@ const Series = () => {
         </div>
         
         <div className="series-featured">
-          <h2 className="text-heading" style={{ textAlign: 'center', marginBottom: '3rem' }}>
+          <h2 className="text-heading" style={{ textAlign: 'center', marginBottom: '4rem' }}>
             Featured Works
           </h2>
           
@@ -45,6 +45,7 @@ const Series = () => {
                     src={work.url} 
                     alt={work.title}
                     className="series-image"
+                    loading="lazy"
                   />
                 </div>
                 <div className="series-info">
